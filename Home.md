@@ -1,5 +1,3 @@
-FireGear is the FirePick repository for 3D-printed (3DP) gears shared by multiple FirePick
-projects. The gears are organized into collections that work together:
 
 #### Herringbone H20
 Herringbone gears are familiar to anyone with a 3D printer, since they are used in the 3DP extruders
@@ -20,9 +18,6 @@ H20 gears have dimensions suited for use with:
 * M5 drive shafts
 * M5 or M8 load shafts
 
-#### Involute Gears
-FireGear will eventually include involute gears that can be used to replace H20 gear combinations with
-their involute counterparts.
 
 
 
