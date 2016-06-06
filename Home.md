@@ -11,7 +11,8 @@ Triangular herringbone gears are not [involute](https://en.wikipedia.org/wiki/In
 makes them noisy and inefficient in comparison with involute gears. However, it is much easier to design
 and customize triangular gears with minimal effort.
 
-The H20 gear family is based on a triangular tooth with a [gear module](https://en.wikipedia.org/wiki/Gear) of 1. 
+The [H20 gear family](https://github.com/firepick/FireGear/wiki/HB20)
+is based on a triangular tooth with a [gear module](https://en.wikipedia.org/wiki/Gear) of 1. 
 H20 gears have dimensions suited for use with:
 
 * standard 20mm extrusions
