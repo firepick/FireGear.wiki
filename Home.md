@@ -11,14 +11,7 @@ Triangular herringbone gears are not [involute](https://en.wikipedia.org/wiki/In
 makes them noisy and inefficient in comparison with involute gears. However, it is much easier to design
 and customize triangular gears with minimal effort.
 
-The [H20 gear family](https://github.com/firepick/FireGear/wiki)
-is based on a triangular tooth with a [gear module](https://en.wikipedia.org/wiki/Gear) of 1. 
-H20 gears have dimensions suited for use with:
-
-* standard 20mm extrusions
-* NEMA 14 or NEMA 17 motors
-* M5 drive shafts
-* M5 or M8 load shafts
+[more...](https://github.com/firepick/FireGear/wiki)
 
 #### Involute Gears
 FireGear will eventually include involute gears that can be used to replace H20 gear combinations with
