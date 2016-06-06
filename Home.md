@@ -1,7 +1,7 @@
 FireGear is the FirePick repository for 3D-printed (3DP) gears shared by multiple FirePick
 projects. The gears are organized into collections that work together:
 
-#### [Herringbone H20]](https://github.com/firepick/FireGear/wiki)
+#### [Herringbone H20](https://github.com/firepick/FireGear/wiki)
 Herringbone gears are familiar to anyone with a 3D printer, since they are used in the 3DP extruders
 to drive the hobbed bolt.
 Herringbone gears are self-aligning, which makes them ideal for transferring power between 3DP plastic parts
