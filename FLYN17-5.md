@@ -2,6 +2,9 @@
 
 [3DP STL](https://github.com/firepick/FireGear/blob/master/Flywheels/STL/FLYN17-5.stl)
 
+<a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/FLYN17-5.jpg"><img
+  src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/FLYN17-5.jpg" height=200px></a>
+
 ### Function
 Flywheel mounted on stepper driveshaft counteracts mid-band resonances
 and load force irregularities by absorbing and restoring angular momentum
