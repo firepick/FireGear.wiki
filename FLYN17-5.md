@@ -42,12 +42,13 @@ by simply unhooking it and re-attaching it to another flywheel.
 #### Tighten the M3 screws
 Slide the flywheel onto the rear shaft of your dual shaft stepper motor. The flywheel
 will pinch the end of the shaft. Tighten the M3 screws until they touch the shaft.
-Turn the flywheel slowly and use the M3 screws to center the inside of the flywheel.
-Once centered, you can tap the flywheel to be close to but not touching the stepper.
+Inspect the flywheel as you turn it slowly--use the M3 screws to align the inside of the
+flywheel.
+Once aligned, you can tap the flywheel to be close to but not touching the stepper.
 The M3 screws will preserve flywheel alignment.
 
 Once the flywheel is centered, tighten each screw just 
 a bit and move on to the next screw. Repeat this for many
-revolutions and you'll center the flywheel and make it snug on the shaft.
+revolutions and you'll be ready to spin up your stepper.
 
 
