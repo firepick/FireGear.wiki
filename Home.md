@@ -1,3 +1,4 @@
+### Gears
 FireGear is the FirePick repository for 3D-printed (3DP) gears shared by multiple FirePick
 projects. The gears are organized into collections that work together:
 
@@ -16,6 +17,11 @@ and customize triangular gears with minimal effort.
 #### Involute Gears
 FireGear will eventually include involute gears that can be used to replace H20 gear combinations with
 their involute counterparts.
+
+### Flywheels
+FireGear also includes flywheels for increasing the performance of your stepper motors
+
+* [FLYN17-5 NEMA17 dual shaft flywheel](FLYN17-5)
 
 
 
