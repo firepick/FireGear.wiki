@@ -21,12 +21,15 @@ additional centering adjustment.
 Two deep notches in the flywheel allow copper wire to be fastened with a
 simple hook bent into each end of the wire.
 
+[See video...](https://www.youtube.com/watch?v=oq9JlByPuo8)
+
 ### Assembly
 Assembly is straightforward except for the wire, which has to be wrapped
 carefully around the flywheel. Since the wire is springy, you will need
 to hold it in place as you wrap it.
 
 * Bend a 3mm hook into the end of the wire
+* Insert hook into flywheel notch
 * Wrap the wire smoothly and tightly around the flywheel (about 15 turns)
 * Hold the wire in place and cut it with enough excess to form another hook
 * Bend the second hook in the wire and hook it into the notch
