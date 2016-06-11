@@ -21,7 +21,7 @@ additional centering adjustment.
 Two deep notches in the flywheel allow copper wire to be fastened with a
 simple hook bent into each end of the wire.
 
-[Flywheels make a difference (video...)](https://www.youtube.com/watch?v=oq9JlByPuo8)
+[Flywheels make a difference...](https://www.youtube.com/watch?v=oq9JlByPuo8)
 
 ### Assembly
 Assembly is straightforward except for the wire, which has to be wrapped
