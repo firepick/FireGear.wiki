@@ -29,6 +29,6 @@ FireGear washers have known dimensions for specific use. Regular metal washers m
 * [M6x2mm washer](https://github.com/firepick/FireGear/blob/master/Washers/STL/W6-2.stl)
 
 ### Tools
-FireGear tools have dimensions for specific use. Regular metal tools may or may not work as well, but their dimensions are rarely consistent.
+FireGear tools have dimensions for specific use. Regular metal tools may work as well, but their dimensions are rarely consistent.
 
 * [10mm wrench](https://github.com/firepick/FireGear/blob/master/Tools/STL/TWRN10.stl)
