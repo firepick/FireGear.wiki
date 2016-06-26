@@ -23,5 +23,9 @@ FireGear also includes flywheels for increasing the performance of your stepper 
 
 * [FLYN17-5 NEMA17 dual shaft flywheel](FLYN17-5)
 
+### Washers
+FireGear washers have known dimensions for specific use. Regular metal washers may work as well, but their dimensions are rarely consistent.
 
+### Tools
+FireGear tools have dimensions for specific use. Regular metal tools may or may not work as well, but their dimensions are rarely consistent.
 
