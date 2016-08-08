@@ -1,5 +1,5 @@
-### FireGear
-FireGear is the FirePick repository for 3D-printed (3DP) gears and other common parts shared by multiple FirePick
+### FireGear&trade;
+FireGear&trade; is the FirePick repository for 3D-printed (3DP) gears and other common parts shared by multiple FirePick&trade;
 projects. The gears are organized into collections that work together.
 
 #### [Herringbone H20](https://github.com/firepick/FireGear/wiki/H20)
@@ -27,6 +27,11 @@ FireGear also includes flywheels for increasing the performance of your stepper 
 FireGear washers have known dimensions for specific use. Regular metal washers may work as well, but their dimensions are rarely consistent.
 
 * [M6x2mm washer](https://github.com/firepick/FireGear/blob/master/Washers/STL/W6-2.stl)
+
+### Cable Chain
+FireGear cable chains are designed to work with the 20mm aluminum extrusions used extensively in FirePick&trade; projects.
+
+* [more...](https://github.com/firepick/FireGear/wiki/CableChain)
 
 ### Tools
 FireGear tools have dimensions for specific use. Regular metal tools may work as well, but their dimensions are rarely consistent.
