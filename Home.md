@@ -43,4 +43,5 @@ These are maker cases intended for ongoing projects requiring continuous modific
 ### Tools
 FireGear tools have dimensions for specific use. Regular metal tools may work as well, but their dimensions are rarely consistent.
 
-* [10mm wrench](https://github.com/firepick/FireGear/blob/master/Tools/STL/TWRN10.stl)
+* [8mm M5 wrench](https://github.com/firepick/FireGear/blob/master/Tools/STL/TWRN08.stl)
+* [10mm M6 wrench](https://github.com/firepick/FireGear/blob/master/Tools/STL/TWRN10.stl)
