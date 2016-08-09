@@ -20,7 +20,7 @@ of about 60&deg;C or 135&deg;F at which it starts losing its shape.
 This means that PLA stepper mounts typically require steppers running cooler at lower currents than capacity.
 For example, a [Pololu #1209 Nema14 stepper](https://www.pololu.com/product/1209) 
 is rated at 1A but will run much cooler at 60-80% of
-nominal (e.g. 600mA). In certain cases, it is helpful to [anneal PLA](https://github.com/firepick/FireGear/wiki/Anneal-PLA)
+nominal current (e.g. 600mA). In certain cases, it is helpful to [anneal PLA](https://github.com/firepick/FireGear/wiki/Anneal-PLA)
 improved performance of parts under load at high temperatures.
 
 Although FirePick 3DP designs are optimized for PLA, they should also be printable in
