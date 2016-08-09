@@ -14,7 +14,8 @@ critical for in-home printing.
 <a href="https://en.wikipedia.org/wiki/Resin_identification_code">
   <img src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/resin7.jpg" height=100px></a>
 
-PLA has a heat deflection temperature (HDT) of about 60&deg;C or 135&deg;F at which it starts losing its shape. 
+PLA has a [heat deflection temperature (HDT)](https://en.wikipedia.org/wiki/Heat_deflection_temperature) 
+of about 60&deg;C or 135&deg;F at which it starts losing its shape. 
 This means that PLA stepper mounts typically require steppers running cooler at lower currents than capacity.
 For example, a [Pololu #1209 Nema14 stepper] is rated at 1A but will run much cooler at 60-80% of
 nominal (e.g. 600mA). In certain cases, it is helpful to [anneal PLA](https://github.com/firepick/FireGear/wiki/Anneal-PLA)
