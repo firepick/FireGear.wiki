@@ -1,6 +1,9 @@
 ### FireGear&trade;
 FireGear&trade; is the FirePick repository for 3D-printed (3DP) gears and other common parts shared by multiple FirePick&trade;
-projects. The gears are organized into collections that work together.
+projects. The gears are organized into collections that work together. Unless otherwise noted, all
+designs are designed to be 3D printable in PushPlastic PLA using Lulzbot Mini with the Lulzbot Cura PLA (eSun) profile
+QuickPrint Standard setting without support. 
+
 
 #### [Herringbone H20](https://github.com/firepick/FireGear/wiki/H20)
 Herringbone gears are familiar to anyone with a 3D printer, since they are used in the 3DP extruders
@@ -32,6 +35,12 @@ FireGear washers have known dimensions for specific use. Regular metal washers m
 FireGear cable chains are designed to work with the 20mm aluminum extrusions used extensively in FirePick&trade; projects.
 
 * [more...](https://github.com/firepick/FireGear/wiki/CableChain)
+
+### Cases 
+FireGear PCB cases mount directly to 20mm aluminum extrusions used extensively in FirePick&trade; projects.
+These are maker cases intended for ongoing projects requiring continuous modification.
+
+* [more...](https://github.com/firepick/FireGear/wiki/Cases)
 
 ### Tools
 FireGear tools have dimensions for specific use. Regular metal tools may work as well, but their dimensions are rarely consistent.
