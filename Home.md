@@ -1,9 +1,7 @@
 ### FireGear&trade;
 FireGear&trade; is the FirePick repository for 3D-printed (3DP) gears and other common parts shared by multiple FirePick&trade;
 projects. The gears are organized into collections that work together. Unless otherwise noted, all
-designs are designed to be 3D printable in PushPlastic PLA using Lulzbot Mini with the Lulzbot Cura PLA (eSun) profile
-QuickPrint Standard setting without support. 
-
+designs are designed to be [3D printable in PLA](3DP).
 
 #### [Herringbone H20](https://github.com/firepick/FireGear/wiki/H20)
 Herringbone gears are familiar to anyone with a 3D printer, since they are used in the 3DP extruders
