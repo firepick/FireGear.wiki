@@ -12,7 +12,7 @@ has high potential for re-use. PLA is also classified as not a health hazard, wh
 critical for in-home printing.
 
 <a href="https://en.wikipedia.org/wiki/Resin_identification_code">
-  src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/resin7.jpg" height=100px></a>
+  <img src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/resin7.jpg" height=100px></a>
 
 PLA has a heat deflection temperature (HDT) of about 60&deg;C or 135&deg;F at which it starts losing its shape. 
 This means that PLA stepper mounts typically require steppers running cooler at lower currents than capacity.
