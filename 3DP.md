@@ -12,7 +12,7 @@ has high potential for re-use. PLA is also classified as not a health hazard, wh
 critical for in-home printing.
 
 <a href="https://en.wikipedia.org/wiki/Resin_identification_code">
-  <img src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/resin7.svg" height=200px></a>
+  <img src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/resin7.jpg" height=100px></a>
 
   <img src="https://github.com/firepick/FireGear/wiki/resin7.svg" height=200px>
 
