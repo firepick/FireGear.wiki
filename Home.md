@@ -40,6 +40,11 @@ These are maker cases intended for ongoing projects requiring continuous modific
 
 * [more...](https://github.com/firepick/FireGear/wiki/Cases)
 
+### Panels
+FireGear panels mount directly to 20mm aluminum extrusions. Each panel holds multiple components wired together for particular use.
+
+* [12V Power Panel](PNL-12VSW)
+
 ### Tools
 FireGear tools have dimensions for specific use. Regular metal tools may work as well, but their dimensions are rarely consistent.
 
