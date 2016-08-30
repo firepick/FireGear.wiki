@@ -8,8 +8,10 @@
 * 12VDC 2.1x5.5mm male coaxial (barrel) input power connector
 * (Optional) 12VDC 2.1x5.5mm coaxial (barrel) output power connector
 
-[3DP STL](https://github.com/firepick/FireGear/blob/master/Panels/STL/PNL-12VSW.stl)
-[See video](https://youtu.be/iIPaXDNhsD0)
+See also:
+
+* [3DP STL](https://github.com/firepick/FireGear/blob/master/Panels/STL/PNL-12VSW.stl)
+* [See video](https://youtu.be/iIPaXDNhsD0)
 
 ### Required
 The panel shown was constructed using the following parts, but
