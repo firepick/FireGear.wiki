@@ -1,6 +1,7 @@
 ### 12V Power Panel
-3DP power distribution and control panel mounts directly to standard
-20mm extrusion and features:
+Protect and monitor your robots power with a
+3DP power distribution and control panel that mounts directly to standard
+20mm extrusion. Features include:
 
 * Lighted on/off switch
 * Backlit power meter (A, V, W, Wh)
