@@ -1,4 +1,10 @@
 ### 12V Power Panel
+
+<a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW.jpg"><img
+  src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW.jpg" height=200px></a>
+<a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-wiring.jpg"><img
+  src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-wiring.jpg" height=200px></a>
+
 Protect and monitor your robots power with a
 3DP power distribution and control panel that mounts directly to standard
 20mm extrusion. Features include:
