@@ -2,8 +2,6 @@
 
 <a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW.jpg"><img
   src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW.jpg" height=200px></a>
-<a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-wiring.jpg"><img
-  src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-wiring.jpg" height=200px></a>
 
 With DIY electronics, it's way too easy to accidentally short-circuit a power
 supply and even cause an electrical fire.
@@ -32,12 +30,15 @@ feel free to choose similar parts with matching dimensions.
 * [Lighted Switch](https://www.digikey.com/product-detail/en/carling-technologies/LRA511-RS-B-012V/432-1281-ND/3025070)
 * [Blade fuse holder](http://www.digikey.com/product-search/en?keywords=F1888-ND)
 * [Multimeter](https://www.amazon.com/bayite-6-5-100V-Display-Multimeter-Voltmeter/dp/B013PKYAV6)
-* [DC Jack 5.5x2.1mm](https://www.digikey.com/product-search/en?keywords=EJ501A-ND) (1-3)
+* [DC Jack 5.5x2.1mm](https://www.digikey.com/product-search/en?keywords=EJ501A-ND) (3)
 * 18AWG solid red wire 
 * 18AWG solid black wire 
 * Female spade red crimp connector (3)
 
 ### Assembly
+<a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-wiring.jpg"><img
+  src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-wiring.jpg" height=200px></a>
+
 * Consult picture for wiring details
 * Screw barrel plug connectors into panel BEFORE soldering. The input power plug is recessed and should be soldered in place
 * Lighted switch wiring is always confusing--consult manufacturer instructions for location of grounded terminal
