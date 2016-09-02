@@ -1,14 +1,14 @@
 ### 12V Power Panel
 
-<a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-lighted.jpg"><img
-  src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-lighted.jpg" height=200px></a>
 <a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW.jpg"><img
   src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW.jpg" height=200px></a>
+<a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-lighted.jpg"><img
+  src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/PNL-12VSW-lighted.jpg" height=200px></a>
 
 With DIY electronics, it's way too easy to accidentally short-circuit a power
 supply and even cause an electrical fire.
 Protect and monitor your robots power with a
-3DP switched power distribution and control panel that mounts directly to standard
+3DP switched and fused power distribution panel that mounts directly to standard
 20mm extrusion. Features include:
 
 * Lighted on/off switch
