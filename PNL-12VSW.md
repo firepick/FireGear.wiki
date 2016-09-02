@@ -7,7 +7,7 @@
 
 With DIY electronics, it's way too easy to accidentally short-circuit a power
 supply and even cause an electrical fire.
-Protect and monitor your robots power with a
+Protect and monitor your robot's power with a
 3DP switched and fused power distribution panel that mounts directly to standard
 20mm extrusion. Features include:
 
