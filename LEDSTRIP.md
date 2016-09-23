@@ -3,7 +3,7 @@
 <a href="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/LEDSTRIP.jpg"><img
   src="https://raw.githubusercontent.com/wiki/firepick/FireGear/images/LEDSTRIP.jpg" height=200px></a>
 
-* [3DP LED strip base](https://github.com/firepick/FireGear/blob/master/LED/STL/LEDSTRIP-12VSW.stl)
+* [3DP LED strip base](https://github.com/firepick/FireGear/blob/master/LED/STL/LEDSTRIP.stl)
 * [3DP LED strip diffuser cover](https://github.com/firepick/FireGear/blob/master/LED/STL/LEDCVRE2.stl)
 * [See video](https://youtu.be/BWOaJRqJMiM)
 
